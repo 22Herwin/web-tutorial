@@ -3,31 +3,202 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>React + TS + Tailwind v4 Setup Guide</title>
+  <title>Web Tutor - Learn Web Development</title>
   <link href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.0/index.css" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-gray-50 text-gray-900">
-  <div class="min-h-screen">
-    <div data-component="header" data-src="components/header.html" class="sticky top-0 z-10"></div>
-    <main class="max-w-6xl mx-auto px-4 py-12">
-      <div data-component="hero" data-src="components/hero.html"></div>
-      <div data-component="nav" data-src="components/nav.html"></div>
-      <div data-component="steps-1-3" data-src="components/steps-1-3.html"></div>
-      <div data-component="steps-4-5" data-src="components/steps-4-5.html"></div>
-      <div data-component="steps-6-7" data-src="components/steps-6-7.html"></div>
-      <div data-step-controls class="flex flex-wrap items-center justify-between gap-3 mt-8">
-        <button type="button" data-step-prev class="px-4 py-2 bg-white border border-gray-300 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-50">Previous</button>
-        <span data-step-counter class="text-sm text-gray-500">Step 1 of 7</span>
-        <button type="button" data-step-next class="px-4 py-2 bg-blue-600 text-white rounded-lg text-sm font-medium hover:bg-blue-700">Next</button>
+  <div class="min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="sticky top-0 z-10 bg-white border-b border-gray-200">
+      <div class="max-w-6xl mx-auto px-4 py-6 flex items-center justify-between">
+        <h1 class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+          Web Tutor
+        </h1>
+        <p class="text-sm text-gray-600">Learn web development step by step</p>
       </div>
-      <div data-component="summary" data-src="components/summary.html"></div>
-    </main>
-    <div data-component="footer" data-src="components/footer.html"></div>
-  </div>
+    </header>
 
-  <script src="script.js"></script>
+    <!-- Main Content -->
+    <main class="flex-1 max-w-6xl mx-auto px-4 py-12 w-full">
+      <!-- Hero Section -->
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold mb-4">Choose Your Learning Path</h2>
+        <p class="text-lg text-gray-600 mb-8">
+          Select a tutorial below to get started with step-by-step guidance and practical examples.
+        </p>
+      </div>
+
+      <!-- Tutorials Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+        <!-- Tutorial Card: React + TS + Tailwind -->
+        <a href="routes/react-setup.html" class="tutorial-card group block">
+          <div class="bg-white rounded-lg shadow-md border border-gray-200 h-full overflow-hidden hover:shadow-lg transition-all duration-300 hover:border-blue-300">
+            <!-- Card Header -->
+            <div class="bg-gradient-to-r from-blue-600 to-purple-600 p-6 text-white">
+              <div class="flex items-center gap-3">
+                <span class="text-3xl">⚛️</span>
+                <div>
+                  <h3 class="text-xl font-bold">React Setup</h3>
+                  <p class="text-sm text-blue-100">Intermediate</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Card Content -->
+            <div class="p-6">
+              <p class="text-gray-600 mb-4">
+                Learn how to set up a modern React development environment with TypeScript and Tailwind CSS v4.
+              </p>
+              
+              <!-- Topics -->
+              <div class="mb-6">
+                <h4 class="text-sm font-semibold text-gray-900 mb-3">What you'll learn:</h4>
+                <ul class="text-sm text-gray-700 space-y-2">
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-600 mt-0.5">✓</span>
+                    <span>Project setup with Vite</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-600 mt-0.5">✓</span>
+                    <span>TypeScript configuration</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-blue-600 mt-0.5">✓</span>
+                    <span>Tailwind CSS v4 setup</span>
+                  </li>
+                </ul>
+              </div>
+              
+              <!-- Footer -->
+              <div class="flex items-center justify-between pt-4 border-t border-gray-200">
+                <span class="text-sm text-gray-500">7 steps</span>
+                <span class="text-blue-600 font-semibold group-hover:translate-x-1 transition-transform">
+                  Start →
+                </span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Tutorial Card: Coming Soon - Vue -->
+        <div class="tutorial-card-coming block opacity-60">
+          <div class="bg-white rounded-lg shadow-md border border-gray-200 h-full overflow-hidden border-dashed">
+            <!-- Card Header -->
+            <div class="bg-gradient-to-r from-green-600 to-emerald-600 p-6 text-white">
+              <div class="flex items-center gap-3">
+                <span class="text-3xl">🖖</span>
+                <div>
+                  <h3 class="text-xl font-bold">Vue 3 Basics</h3>
+                  <p class="text-sm text-green-100">Coming Soon</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Card Content -->
+            <div class="p-6">
+              <p class="text-gray-600 mb-4">
+                Master Vue 3 fundamentals with Composition API and reactive components.
+              </p>
+              
+              <!-- Topics -->
+              <div class="mb-6">
+                <h4 class="text-sm font-semibold text-gray-900 mb-3">What you'll learn:</h4>
+                <ul class="text-sm text-gray-700 space-y-2">
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-600 mt-0.5">✓</span>
+                    <span>Vue 3 setup</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-600 mt-0.5">✓</span>
+                    <span>Composition API</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-green-600 mt-0.5">✓</span>
+                    <span>Component patterns</span>
+                  </li>
+                </ul>
+              </div>
+              
+              <!-- Footer -->
+              <div class="flex items-center justify-between pt-4 border-t border-gray-200">
+                <span class="text-sm text-gray-500">Soon</span>
+                <span class="text-green-600 font-semibold">
+                  Coming →
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tutorial Card: Coming Soon - Node.js -->
+        <div class="tutorial-card-coming block opacity-60">
+          <div class="bg-white rounded-lg shadow-md border border-gray-200 h-full overflow-hidden border-dashed">
+            <!-- Card Header -->
+            <div class="bg-gradient-to-r from-yellow-600 to-orange-600 p-6 text-white">
+              <div class="flex items-center gap-3">
+                <span class="text-3xl">🚀</span>
+                <div>
+                  <h3 class="text-xl font-bold">Node.js API</h3>
+                  <p class="text-sm text-yellow-100">Coming Soon</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Card Content -->
+            <div class="p-6">
+              <p class="text-gray-600 mb-4">
+                Build scalable REST APIs with Node.js, Express, and MongoDB.
+              </p>
+              
+              <!-- Topics -->
+              <div class="mb-6">
+                <h4 class="text-sm font-semibold text-gray-900 mb-3">What you'll learn:</h4>
+                <ul class="text-sm text-gray-700 space-y-2">
+                  <li class="flex items-start gap-2">
+                    <span class="text-yellow-600 mt-0.5">✓</span>
+                    <span>Express server setup</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-yellow-600 mt-0.5">✓</span>
+                    <span>API endpoints</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-yellow-600 mt-0.5">✓</span>
+                    <span>Database integration</span>
+                  </li>
+                </ul>
+              </div>
+              
+              <!-- Footer -->
+              <div class="flex items-center justify-between pt-4 border-t border-gray-200">
+                <span class="text-sm text-gray-500">Soon</span>
+                <span class="text-yellow-600 font-semibold">
+                  Coming →
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Section -->
+      <div class="bg-blue-50 border border-blue-200 rounded-lg p-8 text-center">
+        <h3 class="text-lg font-semibold text-blue-900 mb-2">Learn at Your Own Pace</h3>
+        <p class="text-blue-800">
+          Each tutorial includes step-by-step instructions, code examples, and best practices to help you master web development fundamentals.
+        </p>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 mt-12">
+      <div class="max-w-6xl mx-auto px-4 text-center">
+        <p>&copy; 2026 Web Tutor. A learning platform for modern web development.</p>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
 

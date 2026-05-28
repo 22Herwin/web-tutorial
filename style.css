@@ -117,3 +117,16 @@ body {
 .terminal-header {
     background: #333;
 }
+
+/* Tutorial Cards */
+.tutorial-card {
+    display: block;
+}
+
+.tutorial-card:hover .group {
+    transform: translateY(-2px);
+}
+
+.tutorial-card-coming {
+    cursor: not-allowed;
+}
