@@ -10,7 +10,9 @@
 </head>
 <body class="bg-gray-50 text-gray-900">
   <div class="min-h-screen">
-    <div data-component="header" data-src="../components/header.html" class="sticky top-0 z-10"></div>
+    <!-- Header -->
+    <div data-component="header" data-src="../components/shared/header.html" class="sticky top-0 z-10"></div>
+    
     <main class="max-w-6xl mx-auto px-4 py-12">
       <!-- Back to Tutorials -->
       <div class="mb-6">
@@ -19,19 +21,34 @@
         </a>
       </div>
       
-      <div data-component="hero" data-src="../components/hero.html"></div>
-      <div data-component="nav" data-src="../components/nav.html"></div>
-      <div data-component="steps-1-3" data-src="../components/steps-1-3.html"></div>
-      <div data-component="steps-4-5" data-src="../components/steps-4-5.html"></div>
-      <div data-component="steps-6-7" data-src="../components/steps-6-7.html"></div>
+      <!-- Hero Section -->
+      <div data-component="hero" data-src="../components/shared/hero.html"></div>
+      
+      <!-- Navigation -->
+      <div data-component="nav" data-src="../components/shared/nav.html"></div>
+      
+      <!-- Steps (1-3) -->
+      <div data-component="steps-1-3" data-src="../components/react-setup/steps-1-3.html"></div>
+      
+      <!-- Steps (4-5) -->
+      <div data-component="steps-4-5" data-src="../components/react-setup/steps-4-5.html"></div>
+      
+      <!-- Steps (6-7) -->
+      <div data-component="steps-6-7" data-src="../components/react-setup/steps-6-7.html"></div>
+      
+      <!-- Step Controls -->
       <div data-step-controls class="flex flex-wrap items-center justify-between gap-3 mt-8">
         <button type="button" data-step-prev class="px-4 py-2 bg-white border border-gray-300 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-50">Previous</button>
         <span data-step-counter class="text-sm text-gray-500">Step 1 of 7</span>
         <button type="button" data-step-next class="px-4 py-2 bg-blue-600 text-white rounded-lg text-sm font-medium hover:bg-blue-700">Next</button>
       </div>
-      <div data-component="summary" data-src="../components/summary.html"></div>
+      
+      <!-- Summary -->
+      <div data-component="summary" data-src="../components/react-setup/summary.html"></div>
     </main>
-    <div data-component="footer" data-src="../components/footer.html"></div>
+    
+    <!-- Footer -->
+    <div data-component="footer" data-src="../components/shared/footer.html"></div>
   </div>
 
   <script src="../script.js"></script>
